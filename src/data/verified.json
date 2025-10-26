@@ -1,0 +1,142 @@
+{
+  "earthquake": {
+    "keywords": ["earthquake", "tremor", "seismic", "quake", "shaking"],
+    "title": "Earthquake Safety",
+    "protocol": "**During an earthquake:**\n\n1. **DROP, COVER, and HOLD ON** - Drop to hands and knees, cover your head and neck under a sturdy table or desk, hold on until shaking stops\n2. If indoors, stay inside until shaking stops and it's safe to exit\n3. If outdoors, move away from buildings, streetlights, and utility wires\n4. If in a vehicle, pull over and stop, stay inside\n5. Do NOT stand in doorways - this is outdated advice\n\n**After an earthquake:**\n\n1. Check for injuries and provide first aid\n2. Inspect your home for damage\n3. Be prepared for aftershocks\n4. Listen to emergency broadcasts\n5. Only use phone for emergencies",
+    "source": "CDC Emergency Preparedness & FEMA",
+    "url": "https://www.cdc.gov/disasters/earthquakes/index.html"
+  },
+  "fire": {
+    "keywords": ["fire", "flames", "smoke", "burning", "blaze"],
+    "title": "Fire Safety & Evacuation",
+    "protocol": "**If you discover a fire:**\n\n1. Activate the nearest fire alarm\n2. Call 911 immediately\n3. Evacuate the building using stairs (never elevators)\n4. Stay low if there's smoke\n5. Feel doors before opening - if hot, find another route\n6. Close doors behind you to slow fire spread\n\n**If trapped:**\n\n1. Close doors between you and the fire\n2. Seal cracks with cloth or tape\n3. Call 911 and give your exact location\n4. Signal from a window if possible\n\n**Stop, Drop, and Roll if clothes catch fire**",
+    "source": "National Fire Protection Association & Red Cross",
+    "url": "https://www.nfpa.org/education"
+  },
+  "flood": {
+    "keywords": ["flood", "flooding", "water rising", "flash flood", "high water"],
+    "title": "Flood Safety",
+    "protocol": "**Before/During a flood:**\n\n1. Move to higher ground immediately\n2. Never walk, swim, or drive through flood waters - 6 inches can knock you down, 12 inches can carry away a car\n3. If trapped in a building, go to the highest level (not attic unless you can break through to roof)\n4. Avoid contact with flood water - may be contaminated\n5. Turn off utilities if instructed\n\n**After flooding:**\n\n1. Return home only when authorities say it's safe\n2. Avoid flood water - may contain debris, chemicals, or sewage\n3. Document damage with photos\n4. Clean and disinfect everything that got wet",
+    "source": "CDC & FEMA Flood Safety",
+    "url": "https://www.cdc.gov/disasters/floods/index.html"
+  },
+  "cpr": {
+    "keywords": ["cpr", "cardiac arrest", "heart attack", "not breathing", "unconscious", "unresponsive"],
+    "title": "CPR Basics (Hands-Only)",
+    "protocol": "**For adults who are unresponsive and not breathing:**\n\n1. Call 911 or send someone to call\n2. Check if the person is breathing\n3. If not breathing normally, start CPR:\n   - Place heel of hand in center of chest\n   - Place other hand on top, interlock fingers\n   - Push hard and fast - at least 2 inches deep\n   - Rate: 100-120 compressions per minute (beat of 'Stayin' Alive')\n   - Continue until help arrives or person starts breathing\n\n**Use AED if available** - Turn on and follow voice prompts\n\n**Note:** Hands-only CPR is for adults. Infants and children require different techniques - call 911 for guidance.",
+    "source": "American Heart Association",
+    "url": "https://cpr.heart.org/"
+  },
+  "choking": {
+    "keywords": ["choking", "can't breathe", "heimlich", "airway blocked", "obstruction"],
+    "title": "Choking Relief (Heimlich Maneuver)",
+    "protocol": "**For a conscious adult who is choking:**\n\n1. Ask \"Are you choking?\" If they can't speak/cough, act immediately\n2. Stand behind the person\n3. Make a fist with one hand, place it just above navel\n4. Grasp fist with other hand\n5. Give quick, upward thrusts into abdomen\n6. Repeat until object is expelled or person becomes unconscious\n\n**If person becomes unconscious:**\n- Lower them to the ground\n- Call 911\n- Begin CPR\n\n**For infants:** Use back blows and chest thrusts, NOT abdominal thrusts\n\n**After choking resolved:** Seek medical attention - abdominal thrusts can cause internal injuries",
+    "source": "Red Cross & Mayo Clinic",
+    "url": "https://www.redcross.org/take-a-class/cpr/performing-cpr/child-baby-cpr"
+  },
+  "bleeding": {
+    "keywords": ["bleeding", "cut", "wound", "blood", "hemorrhage", "gash"],
+    "title": "Severe Bleeding Control",
+    "protocol": "**To stop severe bleeding:**\n\n1. **Call 911** if bleeding is severe\n2. Protect yourself - wear gloves if available\n3. **Apply direct pressure** with clean cloth or gauze\n4. Maintain pressure continuously for 10-15 minutes\n5. If blood soaks through, add more cloth on top (don't remove first layer)\n6. **Elevate** the injured area above heart if possible\n7. Apply pressure bandage once bleeding slows\n\n**For life-threatening bleeding:**\n- If limb, consider tourniquet as last resort\n- Mark time tourniquet was applied\n- Do not remove tourniquet once applied\n\n**Do NOT:**\n- Remove embedded objects\n- Peek at wound (breaks clots)\n- Use direct pressure on eye injury or skull fracture",
+    "source": "Red Cross First Aid",
+    "url": "https://www.redcross.org/take-a-class/first-aid"
+  },
+  "burns": {
+    "keywords": ["burn", "burned", "scald", "thermal injury", "fire injury"],
+    "title": "Burn First Aid",
+    "protocol": "**For minor burns (first-degree, small second-degree):**\n\n1. Cool the burn under cool (not cold) running water for 10-20 minutes\n2. Remove jewelry/tight items before swelling starts\n3. Do NOT break blisters\n4. Apply aloe vera or burn cream\n5. Cover with sterile, non-stick bandage\n6. Take over-the-counter pain reliever if needed\n\n**Seek immediate medical care for:**\n- Burns larger than 3 inches\n- Burns on face, hands, feet, genitals, or major joints\n- Third-degree burns (white/charred skin)\n- Chemical or electrical burns\n- Burns in children or elderly\n\n**Do NOT:**\n- Apply ice directly\n- Use butter, oil, or ointments on severe burns\n- Break blisters",
+    "source": "Mayo Clinic & American Burn Association",
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-burns/basics/art-20056649"
+  },
+  "hurricane": {
+    "keywords": ["hurricane", "tropical storm", "cyclone", "typhoon"],
+    "title": "Hurricane Preparedness",
+    "protocol": "**Before hurricane:**\n\n1. Know your evacuation route and zone\n2. Prepare emergency kit (water, food, medications, documents)\n3. Secure outdoor items or bring inside\n4. Board up windows if in evacuation zone\n5. Fill vehicles with gas\n6. Charge all devices\n\n**During hurricane:**\n\n1. Evacuate if ordered to do so\n2. If staying: Stay indoors away from windows\n3. Go to interior room on lowest floor\n4. Do NOT go outside during eye of storm\n5. Listen to weather updates\n\n**After hurricane:**\n\n1. Return only when officials say it's safe\n2. Avoid flood water and downed power lines\n3. Document damage\n4. Use generators outside only",
+    "source": "NOAA & FEMA Hurricane Safety",
+    "url": "https://www.ready.gov/hurricanes"
+  },
+  "tornado": {
+    "keywords": ["tornado", "twister", "funnel cloud"],
+    "title": "Tornado Safety",
+    "protocol": "**Tornado Warning - Take shelter immediately:**\n\n1. Go to basement or interior room on lowest floor\n2. Stay away from windows\n3. Get under sturdy furniture and protect head\n4. Avoid cars, mobile homes, and exterior rooms\n\n**If outdoors:**\n- Seek shelter in sturdy building immediately\n- If no shelter: Lie flat in ditch or low area, cover head\n- Do NOT shelter under bridges or overpasses\n\n**In a vehicle:**\n- Never try to outrun a tornado\n- Park, keep seatbelt on, cover head below windows\n- If possible, get to sturdy shelter\n\n**Mobile home:** Always evacuate to sturdy shelter",
+    "source": "NOAA Storm Prediction Center",
+    "url": "https://www.weather.gov/safety/tornado"
+  },
+  "heat_exhaustion": {
+    "keywords": ["heat exhaustion", "heat stroke", "overheating", "too hot", "heat illness"],
+    "title": "Heat Exhaustion & Heat Stroke",
+    "protocol": "**Heat Exhaustion symptoms:** Heavy sweating, weakness, cool/pale/clammy skin, nausea, headache\n\n**Treatment:**\n1. Move to cool, shaded area\n2. Loosen clothing\n3. Apply cool, wet cloths or take cool bath\n4. Sip water slowly\n5. Rest\n\n**Heat Stroke (MEDICAL EMERGENCY - Call 911):**\n**Symptoms:** Temperature above 103°F, hot/red/dry skin, rapid pulse, confusion, unconsciousness\n\n**Treatment while waiting for 911:**\n1. Move to cool area\n2. Cool person rapidly with cool water or wet sheets\n3. Do NOT give fluids if unconscious\n\n**Prevention:**\n- Drink plenty of water\n- Avoid strenuous activity in extreme heat\n- Wear light, loose clothing",
+    "source": "CDC Heat Illness Prevention",
+    "url": "https://www.cdc.gov/disasters/extremeheat/index.html"
+  },
+  "hypothermia": {
+    "keywords": ["hypothermia", "cold", "freezing", "frostbite", "too cold"],
+    "title": "Hypothermia & Cold Exposure",
+    "protocol": "**Hypothermia symptoms:** Shivering, confusion, slurred speech, drowsiness, weak pulse\n\n**Treatment:**\n1. Call 911 for severe cases\n2. Move person to warm, dry location\n3. Remove wet clothing\n4. Warm center of body first (chest, neck, head, groin)\n5. Use blankets, skin-to-skin contact, or warm compresses\n6. Give warm, non-alcoholic beverages if conscious\n\n**Do NOT:**\n- Apply direct heat (heating pad, hot water)\n- Give alcohol\n- Rub or massage\n- Try to warm extremities first\n\n**Frostbite:**\n- Numbness, white/grayish skin\n- Warm affected area in warm (not hot) water\n- Do NOT rub or use direct heat\n- Seek medical care",
+    "source": "Mayo Clinic & Wilderness Medical Society",
+    "url": "https://www.mayoclinic.org/diseases-conditions/hypothermia/symptoms-causes/syc-20352682"
+  },
+  "poisoning": {
+    "keywords": ["poisoning", "poisoned", "toxic", "ingested", "swallowed"],
+    "title": "Poisoning Emergency",
+    "protocol": "**If someone has been poisoned:**\n\n1. **Call Poison Control immediately: 1-800-222-1222** (24/7, free, confidential)\n2. Have this information ready:\n   - What was swallowed/inhaled\n   - How much\n   - When it happened\n   - Person's age and weight\n   - Current symptoms\n\n**While waiting for guidance:**\n- If unconscious or not breathing: Call 911\n- If vomiting: Turn person on side\n- Do NOT induce vomiting unless told to do so\n- Do NOT give activated charcoal unless instructed\n\n**Inhaled poison:**\n- Get to fresh air immediately\n- Call 911 if difficulty breathing\n\n**Poison on skin:**\n- Remove contaminated clothing\n- Rinse with water for 15-20 minutes",
+    "source": "American Association of Poison Control Centers",
+    "url": "https://www.poison.org/"
+  },
+  "power_outage": {
+    "keywords": ["power outage", "blackout", "no electricity", "no power"],
+    "title": "Power Outage Safety",
+    "protocol": "**During a power outage:**\n\n1. Keep refrigerator/freezer doors closed (food safe 4 hours in fridge, 48 hours in full freezer)\n2. Use flashlights, not candles (fire hazard)\n3. Turn off/unplug appliances to prevent damage from power surge\n4. Never use generators indoors (carbon monoxide hazard)\n5. Check on elderly neighbors\n6. Dress in layers if heating is out\n\n**Food safety:**\n- Discard perishables above 40°F for more than 2 hours\n- When in doubt, throw it out\n\n**Generator safety:**\n- Only use outdoors, 20+ feet from windows\n- Never plug into wall outlet\n- Use heavy-duty extension cords\n\n**Stay informed:** Use battery-powered or hand-crank radio",
+    "source": "Red Cross & CDC",
+    "url": "https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/power-outage.html"
+  },
+  "water_purification": {
+    "keywords": ["water purification", "clean water", "safe water", "purify water", "drinking water"],
+    "title": "Emergency Water Purification",
+    "protocol": "**When tap water is unsafe:**\n\n**Method 1 - Boiling (most effective):**\n1. Bring water to rolling boil\n2. Boil for 1 minute (3 minutes above 6,500 feet elevation)\n3. Let cool before drinking\n\n**Method 2 - Disinfection tablets:**\n- Follow package instructions\n- Usually requires 30 minutes wait time\n\n**Method 3 - Bleach (emergency only):**\n- Use unscented household bleach (6% sodium hypochlorite)\n- 6 drops per gallon of clear water\n- 12 drops per gallon of cloudy water\n- Mix and let stand 30 minutes\n- Should have slight chlorine smell\n\n**Filtration:**\n- Use coffee filter or cloth to remove particles first\n- Then boil or treat\n\n**Water storage:** Use clean, food-grade containers, store 1 gallon per person per day",
+    "source": "CDC Water Treatment",
+    "url": "https://www.cdc.gov/healthywater/emergency/drinking/drinking-water-advisories/boil-water-advisory.html"
+  },
+  "fracture": {
+    "keywords": ["fracture", "broken bone", "break", "bone injury"],
+    "title": "Fracture Immobilization",
+    "protocol": "**If you suspect a fracture:**\n\n1. **Call 911** for severe injuries, open fractures, or suspected spine/neck/head injuries\n2. Do NOT move the person unless necessary\n3. Do NOT try to realign the bone\n\n**Immobilization:**\n1. Stabilize the injured area in the position found\n2. Use splint or rigid material (board, rolled newspaper) along injured area\n3. Extend splint beyond joints above and below injury\n4. Pad splint with cloth\n5. Secure with bandages or cloth strips (not too tight)\n6. Check circulation - if fingers/toes turn blue or cold, loosen\n\n**Apply ice:** Wrapped in cloth, not directly on skin\n\n**Signs of fracture:**\n- Severe pain\n- Deformity\n- Swelling\n- Unable to move or bear weight\n- Bone visible (open fracture)",
+    "source": "Mayo Clinic & Wilderness Medicine",
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-fractures/basics/art-20056641"
+  },
+  "snake_bite": {
+    "keywords": ["snake bite", "snakebite", "snake", "venomous"],
+    "title": "Snake Bite First Aid",
+    "protocol": "**If bitten by a snake:**\n\n1. **Call 911 or get to emergency room immediately** - assume all snakes are venomous\n2. Keep calm and still - movement spreads venom\n3. Remove jewelry/tight clothing before swelling starts\n4. Position bitten area below heart level if possible\n5. Clean wound gently with soap and water if available\n6. Cover with clean, dry dressing\n7. Try to remember snake's appearance (but don't try to catch it)\n\n**Do NOT:**\n- Cut the wound\n- Try to suck out venom\n- Apply tourniquet\n- Apply ice\n- Give alcohol or caffeine\n- Try to catch or kill the snake\n\n**Venomous snake symptoms:**\n- Fang marks\n- Severe pain and swelling\n- Difficulty breathing\n- Nausea/vomiting\n- Blurred vision\n\n**All snake bites require medical evaluation**",
+    "source": "Mayo Clinic & CDC",
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-snake-bites/basics/art-20056681"
+  },
+  "severe_weather": {
+    "keywords": ["severe weather", "storm", "weather emergency", "severe storm"],
+    "title": "Severe Weather Preparedness",
+    "protocol": "**General severe weather preparation:**\n\n1. **Monitor weather:** NOAA Weather Radio, local news, weather apps\n2. **Know the difference:**\n   - **Watch:** Conditions are favorable - be prepared\n   - **Warning:** Occurring now - take action immediately\n\n**Emergency kit must-haves:**\n- Water (1 gallon per person per day for 3 days)\n- Non-perishable food (3-day supply)\n- Battery/hand-crank radio\n- Flashlight and extra batteries\n- First aid kit\n- Whistle for help\n- Dust masks\n- Plastic sheeting and duct tape\n- Wrench/pliers to turn off utilities\n- Manual can opener\n- Local maps\n- Cell phone with chargers\n- Prescription medications\n- Cash\n- Important documents (copies)\n\n**Plan:** Know evacuation routes, meeting places, emergency contacts",
+    "source": "FEMA & Ready.gov",
+    "url": "https://www.ready.gov/kit"
+  },
+  "emergency_supplies": {
+    "keywords": ["emergency kit", "survival kit", "emergency supplies", "disaster supplies"],
+    "title": "Emergency Supply Checklist",
+    "protocol": "**Basic Emergency Supply Kit:**\n\n**Water & Food:**\n- 1 gallon water per person per day (3-day supply minimum)\n- Non-perishable food (3-day supply)\n- Manual can opener\n\n**First Aid & Medical:**\n- First aid kit\n- Prescription medications (7-day supply)\n- Over-the-counter medications\n- Glasses/contact lens supplies\n\n**Tools & Supplies:**\n- Battery/hand-crank radio\n- Flashlight with extra batteries\n- Whistle\n- Dust masks\n- Plastic sheeting and duct tape\n- Wrench/pliers\n- Local maps\n\n**Sanitation:**\n- Moist towelettes\n- Garbage bags\n- Plastic ties\n\n**Communication & Documents:**\n- Cell phone with chargers/backup battery\n- Family emergency plan\n- Copies of important documents (insurance, ID, bank records)\n- Cash and credit cards\n\n**Additional:** Blankets, clothing, fire extinguisher, matches in waterproof container",
+    "source": "FEMA & Red Cross",
+    "url": "https://www.ready.gov/kit"
+  },
+  "wound_care": {
+    "keywords": ["wound care", "wound", "injury", "cut care", "laceration"],
+    "title": "Wound Care & Cleaning",
+    "protocol": "**For minor wounds:**\n\n1. **Wash your hands** thoroughly\n2. **Stop bleeding:** Apply gentle pressure with clean cloth\n3. **Clean the wound:**\n   - Rinse with clean water\n   - Use soap around wound (not in it)\n   - Remove debris with tweezers cleaned with alcohol\n   - Do NOT use hydrogen peroxide or iodine (can damage tissue)\n4. **Apply antibiotic:** Thin layer of antibiotic ointment\n5. **Cover:** Use sterile bandage or clean cloth\n6. **Change dressing:** At least daily or if wet/dirty\n\n**Seek medical care if:**\n- Deep wound (may need stitches)\n- Won't stop bleeding after 10 minutes\n- Caused by animal or human bite\n- Caused by dirty or rusty object\n- Contains embedded debris\n- Shows signs of infection (red, swollen, warm, pus)\n- Unsure of tetanus status\n\n**Tetanus:** Get booster if last shot was more than 5 years ago for dirty wounds, 10 years for clean wounds",
+    "source": "Mayo Clinic First Aid",
+    "url": "https://www.mayoclinic.org/first-aid/first-aid-cuts/basics/art-20056711"
+  },
+  "shelter": {
+    "keywords": ["shelter", "emergency shelter", "temporary shelter", "survival shelter"],
+    "title": "Emergency Shelter Basics",
+    "protocol": "**Finding/creating emergency shelter:**\n\n**Priorities:**\n1. Protection from elements (wind, rain, cold, heat)\n2. Insulation from ground\n3. Visibility for rescuers (if applicable)\n\n**Natural shelter:**\n- Caves (check for animals first)\n- Thick tree groves\n- Rock overhangs\n- Fallen trees\n\n**Improvised shelter:**\n1. **Lean-to:** Prop large branch against tree, cover with smaller branches and leaves\n2. **Debris hut:** A-frame structure covered with leaves, grass, pine needles\n3. **Snow cave:** Hollow out snowbank (winter only, well-ventilated)\n\n**Urban emergencies:**\n- Seek designated emergency shelters\n- Community centers, schools, churches often serve as shelters\n- Call 211 for shelter information\n- Red Cross shelter locations\n\n**Key principles:**\n- Stay dry\n- Insulate from ground (use leaves, branches, blankets)\n- Make visible (for rescue)\n- Ventilation (prevent carbon monoxide if using heat source)",
+    "source": "Wilderness Survival & Red Cross",
+    "url": "https://www.redcross.org/get-help/disaster-relief-and-recovery-services/find-an-open-shelter.html"
+  }
+}

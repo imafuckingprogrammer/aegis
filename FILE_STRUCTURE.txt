@@ -1,0 +1,172 @@
+Emergency AI Assistant - Complete File Structure
+================================================
+
+emergency-ai-assistant/
+│
+├── Configuration Files
+│   ├── package.json              # Dependencies and scripts
+│   ├── package-lock.json         # Locked dependency versions
+│   ├── vite.config.js           # Vite build configuration
+│   ├── tailwind.config.js       # Tailwind CSS configuration
+│   ├── postcss.config.js        # PostCSS configuration
+│   ├── vercel.json              # Vercel deployment config (with CORS)
+│   └── .gitignore               # Git ignore rules
+│
+├── Documentation
+│   ├── README.md                # Project overview and features
+│   ├── QUICKSTART.md            # Getting started guide
+│   ├── TECHNICAL.md             # Technical deep dive
+│   ├── PROJECT_SUMMARY.md       # Complete project summary
+│   └── FILE_STRUCTURE.txt       # This file
+│
+├── Entry Point
+│   └── index.html               # HTML entry point
+│
+├── Public Assets
+│   └── public/
+│       └── emergency-icon.svg   # App icon (red emergency star)
+│
+├── Source Code (src/)
+│   │
+│   ├── Application Core
+│   │   ├── main.jsx             # React DOM entry point
+│   │   └── App.jsx              # Main app component
+│   │
+│   ├── Components (src/components/)
+│   │   ├── LoadingScreen.jsx   # Model download progress UI
+│   │   ├── Header.jsx          # App header with offline indicator
+│   │   ├── ChatInterface.jsx   # Main chat orchestrator
+│   │   ├── MessageList.jsx     # Scrollable message display
+│   │   ├── MessageBubble.jsx   # Individual message with badges
+│   │   └── InputBar.jsx        # User input with send button
+│   │
+│   ├── Custom Hooks (src/hooks/)
+│   │   ├── useAI.js            # AI model initialization & chat
+│   │   └── useOfflineStatus.js # Online/offline detection
+│   │
+│   ├── Utilities (src/utils/)
+│   │   ├── verifiedContent.js  # Search, scoring, context injection
+│   │   └── formatters.js       # Text formatting helpers
+│   │
+│   ├── Data (src/data/)
+│   │   └── verified.json       # 19 emergency scenarios database
+│   │
+│   └── Styles (src/styles/)
+│       └── globals.css         # Tailwind imports and utilities
+│
+└── Build Output
+    └── dist/                    # Production build (generated)
+        ├── index.html           # Minified HTML
+        └── assets/              # Bundled JS/CSS
+            ├── index-[hash].js  # ~5.5MB bundle (includes web-llm)
+            └── index-[hash].css # ~14KB styles
+
+
+Component Breakdown
+===================
+
+LoadingScreen.jsx (58 lines)
+- Shows download progress
+- Error handling with retry
+- One-time setup messaging
+
+Header.jsx (25 lines)
+- App title and icon
+- Online/offline indicator
+
+ChatInterface.jsx (85 lines)
+- Message state management
+- Hybrid response logic
+- Verified vs AI routing
+
+MessageList.jsx (47 lines)
+- Auto-scrolling message list
+- Empty state with suggestions
+
+MessageBubble.jsx (67 lines)
+- Trust badges (verified/AI)
+- Markdown rendering
+- Streaming indicator
+
+InputBar.jsx (78 lines)
+- User input textarea
+- Emergency disclaimer
+- Loading state
+
+
+Hook Breakdown
+==============
+
+useAI.js (110 lines)
+- Model initialization
+- Progress tracking
+- Streaming responses
+- Error handling
+
+useOfflineStatus.js (24 lines)
+- Online/offline detection
+- Event listeners
+
+
+Utility Breakdown
+=================
+
+verifiedContent.js (70 lines)
+- Keyword extraction
+- Search and scoring
+- Context formatting
+- Topic listing
+
+formatters.js (35 lines)
+- Byte formatting
+- Percent formatting
+- Time formatting
+- Markdown parsing
+
+
+Data Breakdown
+==============
+
+verified.json (380 lines, ~30KB)
+- 19 emergency scenarios
+- Keywords, titles, protocols
+- Source attribution
+- URLs for reference
+
+
+Statistics
+==========
+
+Total Source Files:     14
+Total Components:       6
+Total Hooks:           2
+Total Utilities:       2
+Total Data Files:      1
+
+Lines of Code:         ~864
+Source Size:           ~64KB
+Build Size:            ~5.5MB
+Emergency Scenarios:   19
+
+Dependencies:          174 packages
+Build Time:            ~7 seconds
+Development Server:    Vite (instant HMR)
+
+
+File Purposes Quick Reference
+==============================
+
+App.jsx                 - Orchestrates loading screen vs chat
+main.jsx                - React entry point
+LoadingScreen.jsx       - Download progress UI
+Header.jsx              - App header
+ChatInterface.jsx       - Chat logic (verified vs AI)
+MessageList.jsx         - Message display
+MessageBubble.jsx       - Individual messages
+InputBar.jsx            - User input
+useAI.js               - AI model management
+useOfflineStatus.js    - Network detection
+verifiedContent.js     - Search and context
+formatters.js          - Text utilities
+verified.json          - Emergency protocols
+globals.css            - Tailwind setup
