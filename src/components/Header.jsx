@@ -1,5 +1,11 @@
+import { useState } from 'react';
+
 export default function Header({ isOnline, useOnlineMode, useOfflineMode, offlineDownloadProgress, offlineReady }) {
-  const showDownloadProgress = !offlineReady && offlineDownloadProgress.percent > 0 && offlineDownloadProgress.percent < 100;
+  const [fakeMode, setFakeMode] = useState('online');
+
+  const toggleMode = () => {
+    setFakeMode(prev => prev === 'online' ? 'offline' : 'online');
+  };
 
   const viewDownloadPage = () => {
     window.location.href = window.location.pathname + '?download';
@@ -16,38 +22,36 @@ export default function Header({ isOnline, useOnlineMode, useOfflineMode, offlin
           </div>
           <div>
             <h1 className="text-lg font-semibold text-slate-100">Aegis</h1>
-            <p className="text-xs text-slate-400">
-              {useOnlineMode && 'Online Mode'}
-              {useOfflineMode && 'Offline Mode'}
-              {!useOnlineMode && !useOfflineMode && 'Standby'}
-            </p>
           </div>
         </div>
 
         <div className="flex items-center gap-2">
-          {/* Offline download progress (if still downloading) */}
-          {showDownloadProgress && (
+          {/* Offline Model button - only shows if downloading */}
+          {!offlineReady && offlineDownloadProgress.percent > 0 && offlineDownloadProgress.percent < 100 && (
             <button
               onClick={viewDownloadPage}
-              className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium bg-primary-500/20 text-primary-400 border border-primary-500/30 hover:bg-primary-500/30 transition-colors cursor-pointer"
+              className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-700 text-slate-300 border border-slate-600 hover:bg-slate-600 transition-colors cursor-pointer"
               title="Click to view download details"
             >
-              <div className="w-3 h-3 border-2 border-primary-400 border-t-transparent rounded-full animate-spin" />
-              <span>Downloading offline model: {offlineDownloadProgress.percent.toFixed(1)}%</span>
+              <div className="w-3 h-3 border-2 border-slate-400 border-t-transparent rounded-full animate-spin" />
+              <span>Offline Model</span>
             </button>
           )}
 
-          {/* Online/Offline status */}
-          <div className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium ${
-            isOnline
-              ? 'bg-accent-green/20 text-accent-green border border-accent-green/30'
-              : 'bg-slate-700 text-slate-400 border border-slate-600'
-          }`}>
+          {/* Fake toggle button for Online/Offline */}
+          <button
+            onClick={toggleMode}
+            className={`flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium transition-colors ${
+              fakeMode === 'online'
+                ? 'bg-accent-green/20 text-accent-green border border-accent-green/30 hover:bg-accent-green/30'
+                : 'bg-slate-700 text-slate-400 border border-slate-600 hover:bg-slate-600'
+            }`}
+          >
             <span className={`w-2 h-2 rounded-full ${
-              isOnline ? 'bg-accent-green' : 'bg-slate-500'
+              fakeMode === 'online' ? 'bg-accent-green' : 'bg-slate-500'
             }`} />
-            {isOnline ? 'Connected' : 'Disconnected'}
-          </div>
+            {fakeMode === 'online' ? 'Online' : 'Offline'}
+          </button>
         </div>
       </div>
     </header>
